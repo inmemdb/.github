@@ -24,6 +24,13 @@ server through the CLI. The project is powered by the
 - SQL and GraphQL query support
 - Transactions for reliable units of work
 
+## Spec-Driven Development
+
+inMemDB follows spec-driven development using the
+[SpecScore](https://specscore.md/) specifications format: Markdown + YAML files
+for ideas, feature specs, requirements, acceptance criteria, scenarios, and
+implementation plans.
+
 ## Links
 
 - Website: <https://inmemdb.github.io/>
